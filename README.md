@@ -1,2 +1,2 @@
 # matlab-calisma
-matlab çalışma dosyam
+18 aylık MATLAB çalışma planım
